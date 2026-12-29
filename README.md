@@ -77,7 +77,9 @@ There are no test source files and no CI workflow. `./gradlew testDebugUnitTest`
 - Coursework for DA324D (Development of Mobile Applications) at Kristianstad University, autumn 2026. Not maintained. EcoAgent and LuxAgent are scenario labels.
 - The score is a phrase match, not a probability. False positives and missed paraphrases are expected.
 - The token is compiled into the APK. Debug OkHttp logs request and response bodies. The `Authorization` header is redacted.
+- `Log.d` in `GitHubRepository.kt` writes pull request titles and the content of `house_config.json` to the device log in every build. Only the HTTP logging level depends on `BuildConfig.DEBUG`.
 - If Force Merge writes the file and the later close fails, `main` already has the new file and the PR stays open.
+- Branch protection on `main` can block the Force Merge write of `house_config.json`. The file commit and the later close of the pull request are separate requests, so the sequence is not atomic.
 - Default `GITHUB_OWNER` / `GITHUB_REPO` point at this repository if you omit those keys.
 - No smart-home device, HVAC control, or research telemetry is in this code.
 
