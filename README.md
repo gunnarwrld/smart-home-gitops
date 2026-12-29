@@ -41,7 +41,7 @@ Force Merge sequence:
 
 ## Quick start
 
-You need Android Studio, an Android SDK, and a device or emulator on API 26 or newer. The Gradle wrapper is 9.4.1. Kotlin is 2.2.0. `minSdk` is 26 and `targetSdk` is 37. This clone has `gradlew` and no `gradlew.bat`.
+You need Android Studio, an Android SDK, and a device or emulator on API 26 or newer. The Gradle wrapper is 9.4.1, which needs JDK 17 or later to run. Kotlin is 2.2.0. `minSdk` is 26 and `targetSdk` is 37. This clone has `gradlew` and no `gradlew.bat`.
 
 Use a disposable test repository with a `main` branch and a `house_config.json` file. Copy the sample in this repo if needed. Create a fine-grained token limited to that repository with Contents (read and write), Pull requests (read and write) and Issues (read).
 
