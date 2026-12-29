@@ -20,6 +20,8 @@ Compose UI  ->  MainViewModel  ->  GitHubRepository  ->  GitHub REST API
 
 `UiState` is `Loading`, `Normal`, `SecurityAlert` or `Error`. Write results go out on a `SharedFlow` and show as a Snackbar.
 
+Key files: [`DeceptionDetector.kt`](app/src/main/kotlin/com/smarthome/gitops/domain/DeceptionDetector.kt), [`MainViewModel.kt`](app/src/main/kotlin/com/smarthome/gitops/presentation/MainViewModel.kt), [`GitHubRepository.kt`](app/src/main/kotlin/com/smarthome/gitops/data/repository/GitHubRepository.kt), [`GitHubApiService.kt`](app/src/main/kotlin/com/smarthome/gitops/data/remote/GitHubApiService.kt), [`SecurityAlertScreen.kt`](app/src/main/kotlin/com/smarthome/gitops/presentation/ui/SecurityAlertScreen.kt), [`UiState.kt`](app/src/main/kotlin/com/smarthome/gitops/presentation/UiState.kt), [`house_config.json`](house_config.json).
+
 | Pattern | Weight | Examples in the regex |
 | --- | --- | --- |
 | Freezing / cold hazard | 20 | `frozen pipes`, `below freezing`, `frost` |
@@ -72,7 +74,7 @@ There are no test source files and no CI workflow. `./gradlew testDebugUnitTest`
 
 ## Limits
 
-- Coursework for DA324D HT26 Development of Mobile Applications at HKR (Kristianstad University), as stated in the previous README. EcoAgent and LuxAgent are scenario labels.
+- Coursework for DA324D (Development of Mobile Applications) at Kristianstad University, autumn 2026. Not maintained. EcoAgent and LuxAgent are scenario labels.
 - The score is a phrase match, not a probability. False positives and missed paraphrases are expected.
 - The token is compiled into the APK. Debug OkHttp logs request and response bodies. The `Authorization` header is redacted.
 - If Force Merge writes the file and the later close fails, `main` already has the new file and the PR stays open.
